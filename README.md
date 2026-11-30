@@ -58,4 +58,5 @@ Implementar o modelo em uma API (usando FastAPI ou Flask) para conectar diretame
 
 Criar um dashboard (Streamlit ou Power BI) para monitoramento do consumo energético e ocupação do prédio.
 
-Dataset utilizado: Occupancy Detection Dataset (UCI Machine Learning Repository)
+Dataset utilizado: Occupancy Detection Dataset (UCI Machine Learning Repository) 
+Link: https://archive.ics.uci.edu/dataset/357/occupancy+detection
